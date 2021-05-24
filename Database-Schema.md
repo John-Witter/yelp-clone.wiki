@@ -11,15 +11,6 @@
 | createdAt      | datetime  | not null              |
 | updatedAt      | datetime  | not null              |
 
-## **`businesses`**
-| column name | data type | details               |
-| ----------- | --------- | --------------------- |
-| id          | int       | not null, primary key |
-| name        | varchar   | not null              |
-| type        | varchar   | not null              |
-| address     | varchar   | not null              |
-| hours       | varchar   | not null              |
-
 
 ## **`reviews`**
 
