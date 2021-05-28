@@ -1,43 +1,22 @@
 # MVP List
-GoodMovies is a clone of GoodReads that allows users to track movies they've watched or plan to watch as well as leave reviews for other users to decide what to put on their own lists.
+Yelp Jr. is a clone of Yelp that allows users to search for businesses anywhere as well as leave reviews and ratings for other users to decide which businesses to try.
 
 ## Account System
 * Users can sign up, log in, and log out.
-* Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (creating movie lists, writing reviews).
-* Logged in users are directed to a page showing their movie lists.
-* Logged out users are directed to a page showing recently released movies.
-* Users can choose their favorite genres to easily browse movies that are relevant to them.
+* Users can't use certain features without logging in (adding review, adding rating).
 
 ## Hosting on Heroku
 
-## Movies
-* Anyone can view the list of movies present on the website
-    * Can be sorted by genre/rating/cast/etc.
-* Anyone can view the information for a specific movie including a list of user reviews.
-* Logged in users can add movies to their movie lists.
-* Logged in users can write, edit, and remove reviews for a movie.
-* Stretch Goals for Movies
-    * Ability for users to see "recommended" movies based on their favorite genres.
-
-## Movie Lists
-* Logged in users have 2 main movie lists that can not be deleted.
-    * Watched, To Watch
-* Logged in users can create custom movie lists that can be deleted.
-* Logged in users can change the name of any of their custom movie lists.
-* Logged in users can add or remove movies from any list.
-    * A movie can be added to multiple lists.
-* Logged in users can view all movies in a list.
-* Stretch Goals for Movie Lists
-    * Ability to sort lists by genre/rating/cast/etc.
-    * Ability to make a list public or private.
-    * Ability for logged in users to 'follow' another person's movie list.
-    * Logged out users can browse public lists.
+## Businesses
+* Anyone can view the list of businesses present on the website
+* Anyone can view the information for a specific business
+* Logged in users can add rate and review businesses.
 
 ## Ratings
-* Logged in users can rate movies out of 5 stars.
+* Logged in users can rate businesses out of 5 stars.
+  *Stretch
     * Users can change their rating at any time.
-* Ratings can exist without reviews, but not the other way around.
+    * Ratings can exist without reviews, but not the other way around.
 
 ## Reviews
 * Logged in users have the option of writing a review when they rate a movie.
