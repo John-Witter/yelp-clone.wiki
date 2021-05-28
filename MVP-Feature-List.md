@@ -11,17 +11,20 @@ Yelp Jr. is a clone of Yelp that allows users to search for businesses anywhere 
 * Anyone can view the list of businesses present on the website
 * Anyone can view the information for a specific business
 * Logged in users can add rate and review businesses.
+* Businesses are fetched from Yelp using the Yelp Fusion API
+ * The homepage fetches from Yelp if there is search data in the Local Storage
+ * The /businesses page renders a list of businesses fetched from Yelp based on the search input
 
 ## Ratings
 * Logged in users can rate businesses out of 5 stars.
   *Stretch
     * Users can change their rating at any time.
     * Ratings can exist without reviews, but not the other way around.
+    * Ratings will be displayed on the /businesses/:id page
 
 ## Reviews
-* Logged in users have the option of writing a review when they rate a movie.
-    * Logged in users can add a review to past ratings they have made.
-    * The date of creation is saved to allow for easier sorting.
+* Logged in users have the option of writing a review.
+    * Logged in users can add a review to any business.
 * Logged in users can edit or delete their past reviews.
 * Stretch Goals for Reviews
     * Ability for logged in users to like others' reviews.
