@@ -36,12 +36,6 @@ Yelp Jr. is a clone of Yelp that allows users to search for businesses anywhere 
 * Technologies used
 * Link to live site
 * Link to Wiki docs
-* Discussion of two features that show off the team's technical abilities
-* Discussion of both challenges faced and the way the team solved them
+* Discussion of two features that show off the my technical abilities
+* Discussion of both challenges faced and the way I solved them
 * Code snippets to highlight the best code
-
-## Bonus Features
-* Ability to create communities for multiple users to maintain and discuss the same movie list.
-* Populating the website with movies from an API rather than developers creating their own seeder files.
-* Ability for users to tag movies so that others can search for them by those tags.
-    * Pre-defined tags as well as allowing users to create their own.
