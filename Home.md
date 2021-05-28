@@ -1,1 +1,1 @@
-Welcome to the yelp-clone wiki!
+Welcome to the Yelp Jr. wiki!
